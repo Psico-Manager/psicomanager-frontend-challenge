@@ -1,0 +1,88 @@
+export const typography = {
+  heading1: {
+    fontFamily: "Inter",
+    fontSize: "24px",
+    lineHeight: "32px",
+    fontWeight: 500,
+  },
+  heading2: {
+    fontFamily: "Roboto",
+    fontSize: "24px",
+    lineHeight: "24px",
+    fontWeight: 500,
+  },
+  heading3: {
+    fontFamily: "Roboto",
+    fontSize: "20px",
+    lineHeight: "26px",
+    fontWeight: 500,
+  },
+  heading4: {
+    fontFamily: "Roboto",
+    fontSize: "20px",
+    lineHeight: "20px",
+    fontWeight: 700,
+  },
+  body1Bold: {
+    fontFamily: "Roboto",
+    fontSize: "16px",
+    lineHeight: "24px",
+    fontWeight: 700,
+  },
+  body1Regular: {
+    fontFamily: "Roboto",
+    fontSize: "16px",
+    lineHeight: "24px",
+    fontWeight: 400,
+  },
+  body1RegularUnderline: {
+    fontFamily: "Roboto",
+    fontSize: "16px",
+    lineHeight: "24px",
+    fontWeight: 400,
+    textDecoration: "underline",
+  },
+  body2Bold: {
+    fontFamily: "Roboto",
+    fontSize: "14px",
+    lineHeight: "20px",
+    fontWeight: 700,
+  },
+  body2Semi: {
+    fontFamily: "Roboto",
+    fontSize: "14px",
+    lineHeight: "20px",
+    fontWeight: 600,
+  },
+  body2Regular: {
+    fontFamily: "Roboto",
+    fontSize: "14px",
+    lineHeight: "20px",
+    fontWeight: 400,
+  },
+  body2RegularUnderline: {
+    fontFamily: "Roboto",
+    fontSize: "14px",
+    lineHeight: "20px",
+    fontWeight: 400,
+    textDecoration: "underline",
+  },
+  body4Bold: {
+    fontFamily: "Roboto",
+    fontSize: "12px",
+    lineHeight: "16px",
+    fontWeight: 700,
+  },
+  body4Regular: {
+    fontFamily: "Roboto",
+    fontSize: "12px",
+    lineHeight: "16px",
+    fontWeight: 400,
+  },
+  caption: {
+    fontFamily: "Inter",
+    fontSize: "14px",
+    lineHeight: "21px",
+    fontWeight: 400,
+  },
+} as const;
